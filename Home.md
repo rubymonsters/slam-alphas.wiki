@@ -1,6 +1,8 @@
 Welcome to the slam-alphas wiki!
 
-Read about [[Purpose and Goal]] of the project.
+To get you started:
+- [[Purpose and Goal]]
+- [[Design and Identity]] 
 
 The place for concepts and things!
 🔜 
