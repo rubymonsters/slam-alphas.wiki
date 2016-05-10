@@ -1,8 +1,6 @@
-# Project Setup
+# 1. Installation
 
-## 1. Installation
-
-### 1.1 Ruby
+## 1.1 Ruby
 
 **1.1.1 Check which Ruby version is installed on your computer:**
 ```
@@ -32,7 +30,7 @@ d) via Ruby Version Managers:
 
 Please check [here](https://www.ruby-lang.org/en/documentation/installation) for more installation options.
 
-### 1.2 Bundler
+## 1.2 Bundler
 
 **1.2.1 Install the gem packages manager Bundler**
 ```
@@ -41,7 +39,7 @@ $ gem install bundler
 Note: Any time you don't specify a gem version to install, it will always fetch the lastest version.
 Learn more about Bundler [here](http://www.bundler.io).
 
-### 1.3 Rails
+## 1.3 Rails
 
 **1.3.1 Then please install Rails (please be patient, it will take a while):**
 ```
@@ -52,7 +50,7 @@ $ gem install rails
 $ rails -v
 ```
 
-## 2. Unix Commands
+# 2. Unix Commands
 
 **2.1 Print the current working directory:**
 ```
@@ -70,7 +68,7 @@ Hint: Use the `tab` key after `cd` every time you need to check the existing fil
 $ ls
 ```
 
-## 3. Create a new Rails project
+# 3. Create a new Rails project
 
 **3.1 Generate your project locally in the current directory with:**
 ```
@@ -110,7 +108,7 @@ or:
 $ rails c
 ```
 
-### 4. Git
+# 4. Git
 
 **4.1 Make sure to be in the right directory and initialize your project as a git project:**
 ```
@@ -146,11 +144,11 @@ $ git push -u origin master
 
 **4.5.1 Add files:**
 
-a) only a single file:
+a) Only a single file:
 ```
 $ git add filename
 ```
-b) add everything in the current directory:
+b) Add everything in the current directory:
 ```
 $ git add .
 ```
@@ -182,7 +180,7 @@ $ git branch -r
 $ git push origin master
 ```
 
-### 5. Get the `slam_alphas` project by forking from Github
+# 5. Get the `slam_alphas` project by forking from Github
 
 **5.1 Get a full copy of the project into your local computer:**
 
