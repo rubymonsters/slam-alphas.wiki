@@ -108,7 +108,7 @@ or:
 $ rails c
 ```
 
-# 4. Git
+# 4. Initialize your Github repository
 
 **4.1 Make sure to be in the right directory and initialize your project as a git project:**
 ```
@@ -129,58 +129,16 @@ b) via HTTPS:
 ```
 $ git remote add origin https://github.com/rubymonsters/slam-alphas.git
 ```
-**4.3 Commit your project to your repository with a short message:**
+**4.3 Commit your project to your repository with a short message, for example:**
 ```
-$ git commit -m "First commit"
-or:
-$ git commit -m 'Initial commit'
+$ git commit -m "Initial commit"
 ```
 **4.4 Push your latest changes to your Github repository with the paramater `upstream`:**
 ```
 $ git push -u origin master 
 ```
 
-**4.5 Every time you have changed something in your project, repeat following tasks:**
-
-**4.5.1 Add files:**
-
-a) Only a single file:
-```
-$ git add filename
-```
-b) Add everything in the current directory:
-```
-$ git add .
-```
-**4.5.2 Check the status of your files:**
-```
-$ git status
-```
-**4.5.3 Commit your latest changes to Github with a short message, for example:**
-```
-$ git commit -m 'Update requirement infos to README file'
-```
-**4.5.4 Check the status of your files again:**
-```
-$ git status
-```
-**4.5.5 Before you push, check the branch versions:**
-
-a) locally:
-```
-$ git branch -v
-```
-b) all existing branches (local and remote):
-```
-$ git branch -r
-```
-
-**4.5.6 Push your latest commits to the remote `origin` with the branch `master`:**
-```
-$ git push origin master
-```
-
-# 5. Get the `slam_alphas` project by forking from Github
+# 5. Get the project by cloning from Github
 
 **5.1 Get a full copy of the project into your local computer:**
 
@@ -192,6 +150,78 @@ b) via HTTPS:
 ```
 $ git clone https://github.com/rubymonsters/slam-alphas.git
 ```
+
+**5.2 Every time you have changed something in your project, repeat following tasks:**
+
+**5.2.1 Add files:**
+
+a) Only a single file:
+```
+$ git add filename
+```
+b) Add everything in the current directory:
+```
+$ git add .
+```
+**5.2.2 Check the status of your files:**
+```
+$ git status
+```
+**5.2.3 Commit your latest changes with a short message, for example:**
+```
+$ git commit -m 'Update requirement infos to README file'
+```
+**5.2.4 Check the status of your files again:**
+```
+$ git status
+```
+**5.2.5 Push your latest commits to the remote `origin` with the branch `master`:**
+```
+$ git push origin master
+```
+
+# 6. Helpful Git commands
+
+**6.1 Check the branch versions (for example before you push):**
+
+a) locally:
+```
+$ git branch -v
+```
+b) all existing branches (local and remote from all contributors):
+```
+$ git branch -r
+```
+
+**6.2 If you are working on a feature, create a separate branch for each feature, for example do:**
+```
+$ git checkout -b another-branch
+```
+**6.3 If you want to switch from a current branch to another exisiting branch, for example do:**
+```
+$ git checkout yet-another-branch
+```
+You should now have 3 branches:
+```
+yet-another-branch
+another-branch 
+master
+```
+**6.4 If you want to push from the current branch (which is not master), do:**
+```
+$ git push origin yet-another-branch
+```
+**6.5 If you want to fetch the latest changes from the project, do:**
+```
+$ git fetch origin master
+```
+Note: It will fetch the latest changes (merged commits) from master but will not modify anything in your current branch.
+
+**6.6 If you want to get the latest changes from the branch `master` of the remote `origin` and want to merge it into your current branch at the same time, do:**
+```
+$ git pull origin master
+```
+Hint: Please be careful with `git pull`, it may cause merge conflicts. Better use `git fetch` first, then `git merge` or `git pull`.
 
 
  
