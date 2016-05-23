@@ -2,13 +2,13 @@
 
 ## 1.1 Ruby
 
-**1.1.1 Check which Ruby version is installed on your computer:**
+**1.1.1 Check which Ruby version you are currently using:**
 ```
 $ ruby -v
 ```
 Output example:
 ```
-ruby 2.1.5p273 (2014-11-13 revision 48405) [x86_64-darwin14.0]
+ruby 2.2.4p230 (2015-12-16 revision 53155) [x86_64-darwin15]
 ```
 
 **1.1.2 If you don't have Ruby installed yet, please go to these installation pages:**
@@ -22,7 +22,9 @@ b) Install for Mac:
 c) Install for Windows:
 * https://www.ruby-lang.org/en/documentation/installation/#rubyinstaller
 
-d) via Ruby Version Managers:
+**1.1.3 Install via a Ruby Version Manager**
+
+Use a Ruby Version Manager to install multiple Ruby versions. This is handy to switch between different Ruby versions, if different projects require different Ruby versions.
 * rbenv
  * https://www.ruby-lang.org/en/documentation/installation/#rbenv
 * RVM
@@ -36,7 +38,7 @@ Please check [here](https://www.ruby-lang.org/en/documentation/installation) for
 ```
 $ gem install bundler
 ```
-Note: Any time you don't specify a gem version to install, it will always fetch the lastest version.
+Note: Any time you don't specify a gem version to install, it will always fetch the latest version.
 Learn more about Bundler [here](http://www.bundler.io).
 
 ## 1.3 Rails
@@ -45,12 +47,37 @@ Learn more about Bundler [here](http://www.bundler.io).
 ```
 $ gem install rails
 ```
-**1.3.2 Check which Rails version has been installed:**
+**1.3.2 Check which Rails version you are currently using:**
 ```
 $ rails -v
 ```
 
-# 2. Unix Commands
+## 1.4 Git
+
+Mac:
+```
+$ brew install git
+or:
+Download from http://sourceforge.net/projects/git-osx-installer/
+```
+
+Linux
+```
+Ubuntu:
+$ sudo apt-get install git
+
+Fedora:
+$ yum install git-core
+```
+
+Windows:
+```
+Download from http://msysgit.github.com/
+or:
+Use the Git package that comes along with the Ruby Installer Bundle mentioned in the Ruby section above
+```
+
+## 2. Unix Commands
 
 **2.1 Print the current working directory:**
 ```
@@ -151,9 +178,11 @@ b) via HTTPS:
 $ git clone https://github.com/rubymonsters/slam-alphas.git
 ```
 
-**5.2 Every time you have changed something in your project, repeat following tasks:**
+# 6. Frequent Git flow
+ 
+Every time you have changed something in your project, repeat following tasks:**
 
-**5.2.1 Add files:**
+**6.1 Add files:**
 
 a) Only a single file:
 ```
@@ -163,26 +192,26 @@ b) Add everything in the current directory:
 ```
 $ git add .
 ```
-**5.2.2 Check the status of your files:**
+**6.2 Check the status of your files:**
 ```
 $ git status
 ```
-**5.2.3 Commit your latest changes with a short message, for example:**
+**6.3 Commit your latest changes with a short message, for example:**
 ```
 $ git commit -m 'Update requirement infos to README file'
 ```
-**5.2.4 Check the status of your files again:**
+**6.4 Check the status of your files again:**
 ```
 $ git status
 ```
-**5.2.5 Push your latest commits to the remote `origin` with the branch `master`:**
+**6.5 Push your latest commits to the branch `master` of the remote `origin`:**
 ```
 $ git push origin master
 ```
 
-# 6. Helpful Git commands
+# 7. Helpful Git commands
 
-**6.1 Check the branch versions (for example before you push):**
+**7.1 Check the branch versions (for example before you push):**
 
 a) locally:
 ```
@@ -193,11 +222,11 @@ b) all existing branches (local and remote from all contributors):
 $ git branch -r
 ```
 
-**6.2 If you are working on a feature, create a separate branch for each feature, for example do:**
+**7.2 If you are working on a feature, create a separate branch for each feature, for example do:**
 ```
 $ git checkout -b another-branch
 ```
-**6.3 If you want to switch from a current branch to another exisiting branch, for example do:**
+**7.3 If you want to switch from a current branch to another exisiting branch, for example do:**
 ```
 $ git checkout yet-another-branch
 ```
@@ -207,17 +236,19 @@ yet-another-branch
 another-branch 
 master
 ```
-**6.4 If you want to push from the current branch (which is not master), do:**
+**7.4 If you want to push from the current branch (e.g. yet-another-branch) to the remote branch `origin`, do:**
 ```
 $ git push origin yet-another-branch
 ```
-**6.5 If you want to fetch the latest changes from the project, do:**
+Note: Your local branch name should have the same name as the branch on Github you want to push to, otherwise it won"t work.
+
+**7.5 If you want to fetch the latest changes from the project, do:**
 ```
 $ git fetch origin master
 ```
-Note: It will fetch the latest changes (merged commits) from master but will not modify anything in your current branch.
+Note: It will fetch the latest changes (merged commits) from the branch `master` of the remote `origin` but will not modify anything in your current local branch.
 
-**6.6 If you want to get the latest changes from the branch `master` of the remote `origin` and want to merge it into your current branch at the same time, do:**
+**7.6 If you want to get the latest changes from the branch `master` of the remote `origin` and want to merge it into your current branch at the same time, do:**
 ```
 $ git pull origin master
 ```
