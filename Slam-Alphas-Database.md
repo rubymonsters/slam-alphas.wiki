@@ -22,23 +22,20 @@ To be determined:
 
 The Alphas came up with quite a lot of properties that a user can fill out. I'm quite torn about some, especially since it's not clear if that will all be publicly available. But I will address that in the next chat.
 
-## User
-
-### Development stage 1
-- general
+## Development stage 1
 - first_name
 - last_name
 - location (city and country)
 - email
 - age (is that necessary?)
 
-### Development stage 2
+## Development stage 2
 - facebook
 - link to a video recording (maybe embed that as well?)
 - picture
 - is recommended by (-> another user or admin)
   
-### Development stage 3
+## Development stage 3
 - availability on weekends, on work days, during (school) holidays
 - can/ will travel, within 50km radius, within 100km radius, within 300km radius, any distance
 - travels via car, train, plane
