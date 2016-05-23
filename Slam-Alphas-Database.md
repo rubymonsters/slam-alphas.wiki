@@ -22,41 +22,34 @@ To be determined:
 
 The Alphas came up with quite a lot of properties that a user can fill out. I'm quite torn about some, especially since it's not clear if that will all be publicly available. But I will address that in the next chat.
 
-User
+## User
+
+### Development stage 1
 - general
-  first_name last_name
-  location (city and country)
-  contact email
-  contact facebook
-  link to a video recording (maybe embed that as well?)
-  picture
-  age (is that necessary?)
-  is recommended by (-> another user or admin)
+- first_name
+- last_name
+- location (city and country)
+- email
+- age (is that necessary?)
+
+### Development stage 2
+- facebook
+- link to a video recording (maybe embed that as well?)
+- picture
+- is recommended by (-> another user or admin)
   
-- travel information
-  availability time
-    on weekends  
-    on work days
-    during (school) holidays
-  can/ will travel
-    within 50km radius
-    within 100km radius
-    within 300km radius
-    any distance
-  travels via
-    car
-    train
-    plane
-  travel assets (all train related)
-    Bahncard 25
-    Bahncard 50
-    Bahncard 100
-    Österreichcard
-    Halbtax
+### Development stage 3
+- availability on weekends, on work days, during (school) holidays
+- can/ will travel, within 50km radius, within 100km radius, within 300km radius, any distance
+- travels via car, train, plane
+- has Bahncard 25
+- has Bahncard 50
+- has Bahncard 100
+- has Österreichcard
+- Halbtax
 
-Admins/ Alphas only
-  link to website
-
+## Admins/ Alphas only
+- link to website
 
 ## Sorting
 
