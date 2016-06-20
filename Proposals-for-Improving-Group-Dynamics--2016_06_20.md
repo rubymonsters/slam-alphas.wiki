@@ -9,4 +9,6 @@
 
 - When the project is more advanced we could pair. 
 
+- Maybe one of us can co-coach in some sessions (given that we know the topic and feel comfortable with it)
+
 Optional: Members could do what was done during session in their own repository.  
