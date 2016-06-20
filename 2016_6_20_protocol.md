@@ -50,6 +50,17 @@ in def params there has to be :website to be put to the things that are permitte
 User is allowed to add a website to the page.
 
 
+Next session we're going to work on validating the user's url input, so the user actually has to enter a valid url. 
+
+Info on  formal validation in rails : http://guides.rubyonrails.org/active_record_validations.html#format
+
+hint: Learn regular expressions
+
+Or alternatively use a validation gem like this one: 
+
+ https://github.com/perfectline/validates_url
+
+
 
 
 
