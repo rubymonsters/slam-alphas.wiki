@@ -4,7 +4,9 @@ app/views/shared/-navigation
 vies/layouts/application.html.erb
 views/users/show.html.erb
 
+```
 <%= render partial: „shared/navigation“ %>
+'''
 
 
 Navigation partial had to be moved to the top.
